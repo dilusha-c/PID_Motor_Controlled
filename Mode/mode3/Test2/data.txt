@@ -1,0 +1,11 @@
+Kp = 0.12
+Ki = 0.03
+Kd = 0.12
+
+===== PID PERFORMANCE =====
+Steady State: 151.63 RPM
+Settling Time: 19.60 s
+Rise Time: 3.60 s
+Overshoot: 3.44 %
+Steady-State Error: 1.63 RPM
+

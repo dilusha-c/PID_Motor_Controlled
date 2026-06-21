@@ -1,9 +1,5 @@
 # PID-Controlled DC Motor Stabilization System
 
-**Course:** IE 3034 – Control Systems Engineering  
-**Semester:** 3rd Year, 1st Semester 2026  
-**Group:** 01
-
 ## Project Overview
 
 This project implements a real-time **Proportional-Integral-Derivative (PID) speed controller** for a 12V brushed DC motor driven by a Raspberry Pi 4. The system models a conveyor belt drive application where the motor must be stabilized at a target speed with minimal overshoot and steady-state error.
